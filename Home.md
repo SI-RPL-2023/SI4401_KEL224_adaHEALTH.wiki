@@ -39,5 +39,5 @@ Dengan adanya aplikasi ini, pengguna dapat teredukasi mengenai lingkup kesehatan
 
 * **Link Trello**: https://trello.com/invite/b/xFT4viVP/ATTI3d6b248be778d4c1066aab34cbf0dfcd43A8260A/kelompok-224
 
-* **Proposal: https**://docs.google.com/document/d/1cDANkkkN_dzldLlctWbwc72Mg12fqkRmNbIbaqMYmCI/edit?usp=sharing
+* **Proposal: https**: https://docs.google.com/document/d/1cDANkkkN_dzldLlctWbwc72Mg12fqkRmNbIbaqMYmCI/edit?usp=sharing
 

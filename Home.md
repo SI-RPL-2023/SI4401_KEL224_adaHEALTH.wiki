@@ -41,3 +41,4 @@ Dengan adanya aplikasi ini, pengguna dapat teredukasi mengenai lingkup kesehatan
 
 * **Proposal**: https://docs.google.com/document/d/1cDANkkkN_dzldLlctWbwc72Mg12fqkRmNbIbaqMYmCI/edit?usp=sharing
 
+Revisi Proposal v2 : https://docs.google.com/document/d/1jbwMrtcuz4-b4VorjmS4CMeZa67912NLAomASEVPn9Y/edit?usp=sharing
